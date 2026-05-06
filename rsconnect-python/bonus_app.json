@@ -1,0 +1,12 @@
+{
+    "https://api.shinyapps.io": {
+        "server_url": "https://api.shinyapps.io",
+        "filename": "/Users/sherrywang/Desktop/bonus_app",
+        "app_url": "https://sherrymeow03.shinyapps.io/bonus_app/",
+        "app_id": "17304173",
+        "app_guid": null,
+        "title": "bonus_app",
+        "app_mode": "python-shiny",
+        "app_store_version": 1
+    }
+}
